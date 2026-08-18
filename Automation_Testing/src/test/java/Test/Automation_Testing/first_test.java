@@ -15,4 +15,14 @@ public class first_test {
 	{
 		System.out.println("My second test case");
 	}
+	@Test
+	void you()
+	{
+		System.out.println("My program");
+	}
+	@Test
+	void name()
+	{
+		System.out.println("My name is ");
+	}
 }
